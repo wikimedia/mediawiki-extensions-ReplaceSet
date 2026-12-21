@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"replaceset-desc": "<nowiki>{{#replaceset}}</nowiki> تجزیہ کار فنکشن شامل کریندا ہے جیہڑا متن دے حصیاں کوں فارمیٹ شدہ متن نال بدلݨ کیتے ورتیا ویندا ہے",
+	"replaceset-error-calllimit": "ReplaceSet کال حد ($1) پُڄ ڳئی ہے۔",
+	"replaceset-error-regexnoend": "regex نمونے \"$1\" وچ اختتامی حد بندی '$2' گم ہے",
+	"replaceset-error-regexbadmodifier": "regex ترمیم کنندہ '$1' درست کائنی۔"
+}
